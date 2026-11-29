@@ -2,12 +2,12 @@
 
 60 problems: 38 I'd solved before 26 Nov 2026 to revise, plus 22 important interview Mediums I hadn't solved yet (🆕). A box ticks itself when NeetCode syncs a new submission for that problem to this repo.
 
-**Overall: 10 / 60** &nbsp; `███░░░░░░░░░░░░░░░░░` &nbsp; 17%
+**Overall: 11 / 60** &nbsp; `████░░░░░░░░░░░░░░░░` &nbsp; 18%
 
 | Day | Focus | Progress |
 |---|---|---|
 | [Day 1](#day-1) | Core patterns: the first problem of each topic | 4 / 20 `██░░░░░░░░` |
-| [Day 2](#day-2) | Next layer: standard follow-ups in each topic | 2 / 20 `█░░░░░░░░░` |
+| [Day 2](#day-2) | Next layer: standard follow-ups in each topic | 3 / 20 `██░░░░░░░░` |
 | [Day 3](#day-3) | Harder classics: finish the interview set | 4 / 20 `██░░░░░░░░` |
 
 **Up next:** [Contains Duplicate](https://neetcode.io/problems/duplicate-integer) · Arrays & Hashing · Easy (Day 1)
@@ -41,7 +41,7 @@ _Core patterns: the first problem of each topic_ · **4 / 20** done
 
 ## Day 2
 
-_Next layer: standard follow-ups in each topic_ · **2 / 20** done
+_Next layer: standard follow-ups in each topic_ · **3 / 20** done
 
 | | # | Problem | Topic | Difficulty | Done on | Code |
 |:-:|--:|---|---|---|---|---|
@@ -58,7 +58,7 @@ _Next layer: standard follow-ups in each topic_ · **2 / 20** done
 | ✅ | 31 | **[Lowest Common Ancestor of a Binary Search Tree](https://neetcode.io/problems/lowest-common-ancestor-in-binary-search-tree)** | Trees | 🟡 Medium | 30 Nov, 00:54 | [old](Data%20Structures%20%26%20Algorithms/lowest-common-ancestor-in-binary-search-tree/submission-1.py) · [new](Data%20Structures%20%26%20Algorithms/lowest-common-ancestor-in-binary-search-tree/submission-2.py) |
 | ⬜ | 32 | [Decode Ways](https://neetcode.io/problems/decode-ways) 🆕 | 1-D Dynamic Programming | 🟡 Medium |  |  |
 | ⬜ | 33 | [Spiral Matrix](https://neetcode.io/problems/spiral-matrix) | Math & Geometry | 🟡 Medium |  | [old](Data%20Structures%20%26%20Algorithms/spiral-matrix/submission-2.py) |
-| ⬜ | 34 | [Course Schedule](https://neetcode.io/problems/course-schedule) | Graphs | 🟡 Medium |  | [old](Data%20Structures%20%26%20Algorithms/course-schedule/submission-4.py) |
+| ✅ | 34 | **[Course Schedule](https://neetcode.io/problems/course-schedule)** | Graphs | 🟡 Medium | 30 Nov, 01:37 | [old](Data%20Structures%20%26%20Algorithms/course-schedule/submission-4.py) · [new](Data%20Structures%20%26%20Algorithms/course-schedule/submission-6.py) |
 | ⬜ | 35 | [Binary Tree Level Order Traversal](https://neetcode.io/problems/level-order-traversal-of-binary-tree) | Trees | 🟡 Medium |  | [old](Data%20Structures%20%26%20Algorithms/level-order-traversal-of-binary-tree/submission-0.py) |
 | ⬜ | 36 | [Coin Change](https://neetcode.io/problems/coin-change) | 1-D Dynamic Programming | 🟡 Medium |  | [old](Data%20Structures%20%26%20Algorithms/coin-change/submission-2.py) |
 | ⬜ | 37 | [Remove Nth Node From End of List](https://neetcode.io/problems/remove-node-from-end-of-linked-list) 🆕 | Linked List | 🟡 Medium |  |  |
@@ -116,7 +116,7 @@ _Harder classics: finish the interview set_ · **4 / 20** done
 | Trees | 3 / 9 `███░░░░░░░` |
 | Backtracking | 0 / 2 `░░░░░░░░░░` |
 | Tries | 0 / 2 `░░░░░░░░░░` |
-| Graphs | 0 / 6 `░░░░░░░░░░` |
+| Graphs | 1 / 6 `██░░░░░░░░` |
 | 1-D Dynamic Programming | 1 / 9 `█░░░░░░░░░` |
 | 2-D Dynamic Programming | 0 / 2 `░░░░░░░░░░` |
 | Greedy | 1 / 2 `█████░░░░░` |
