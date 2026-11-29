@@ -101,6 +101,7 @@ _Harder classics: finish the interview set_ · **4 / 20** done
 | [Best Time To Buy And Sell Stock Ii](https://neetcode.io/problems/best-time-to-buy-and-sell-stock-ii) | 28 Nov, 00:48 |
 | [Eating Bananas](https://neetcode.io/problems/eating-bananas) | 29 Nov, 02:28 |
 | [Search Insert Position](https://neetcode.io/problems/search-insert-position) | 29 Nov, 12:58 |
+| [Balanced Binary Tree](https://neetcode.io/problems/balanced-binary-tree) | 29 Nov, 13:17 |
 
 ## By topic
 
