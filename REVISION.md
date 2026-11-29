@@ -2,13 +2,13 @@
 
 60 problems: 38 I'd solved before 26 Nov 2026 to revise, plus 22 important interview Mediums I hadn't solved yet (🆕). A box ticks itself when NeetCode syncs a new submission for that problem to this repo.
 
-**Overall: 11 / 60** &nbsp; `████░░░░░░░░░░░░░░░░` &nbsp; 18%
+**Overall: 12 / 60** &nbsp; `████░░░░░░░░░░░░░░░░` &nbsp; 20%
 
 | Day | Focus | Progress |
 |---|---|---|
 | [Day 1](#day-1) | Core patterns: the first problem of each topic | 4 / 20 `██░░░░░░░░` |
 | [Day 2](#day-2) | Next layer: standard follow-ups in each topic | 3 / 20 `██░░░░░░░░` |
-| [Day 3](#day-3) | Harder classics: finish the interview set | 4 / 20 `██░░░░░░░░` |
+| [Day 3](#day-3) | Harder classics: finish the interview set | 5 / 20 `██░░░░░░░░` |
 
 **Up next:** [Contains Duplicate](https://neetcode.io/problems/duplicate-integer) · Arrays & Hashing · Easy (Day 1)
 
@@ -68,7 +68,7 @@ _Next layer: standard follow-ups in each topic_ · **3 / 20** done
 
 ## Day 3
 
-_Harder classics: finish the interview set_ · **4 / 20** done
+_Harder classics: finish the interview set_ · **5 / 20** done
 
 | | # | Problem | Topic | Difficulty | Done on | Code |
 |:-:|--:|---|---|---|---|---|
@@ -78,7 +78,7 @@ _Harder classics: finish the interview set_ · **4 / 20** done
 | ⬜ | 44 | [Word Search](https://neetcode.io/problems/search-for-word) | Backtracking | 🟡 Medium |  | [old](Data%20Structures%20%26%20Algorithms/search-for-word/submission-3.py) |
 | ⬜ | 45 | [Design Add And Search Words Data Structure](https://neetcode.io/problems/design-word-search-data-structure) 🆕 | Tries | 🟡 Medium |  |  |
 | ⬜ | 46 | [Number of Connected Components In An Undirected Graph](https://neetcode.io/problems/count-connected-components) 🆕 | Graphs | 🟡 Medium |  |  |
-| ⬜ | 47 | [Longest Common Subsequence](https://neetcode.io/problems/longest-common-subsequence) | 2-D Dynamic Programming | 🟡 Medium |  | [old](Data%20Structures%20%26%20Algorithms/longest-common-subsequence/submission-0.py) |
+| ✅ | 47 | **[Longest Common Subsequence](https://neetcode.io/problems/longest-common-subsequence)** | 2-D Dynamic Programming | 🟡 Medium | 30 Nov, 02:13 | [old](Data%20Structures%20%26%20Algorithms/longest-common-subsequence/submission-0.py) · [new](Data%20Structures%20%26%20Algorithms/longest-common-subsequence/submission-1.py) |
 | ⬜ | 48 | [Jump Game](https://neetcode.io/problems/jump-game) | Greedy | 🟡 Medium |  | [old](Data%20Structures%20%26%20Algorithms/jump-game/submission-0.py) |
 | ⬜ | 49 | [Product of Array Except Self](https://neetcode.io/problems/products-of-array-discluding-self) | Arrays & Hashing | 🟡 Medium |  | [old](Data%20Structures%20%26%20Algorithms/products-of-array-discluding-self/submission-4.py) |
 | ✅ | 50 | **[Container With Most Water](https://neetcode.io/problems/max-water-container)** | Two Pointers | 🟡 Medium | 26 Nov, 06:17 | [old](Data%20Structures%20%26%20Algorithms/max-water-container/submission-7.py) · [new](Data%20Structures%20%26%20Algorithms/max-water-container/submission-9.py) |
@@ -118,7 +118,7 @@ _Harder classics: finish the interview set_ · **4 / 20** done
 | Tries | 0 / 2 `░░░░░░░░░░` |
 | Graphs | 1 / 6 `██░░░░░░░░` |
 | 1-D Dynamic Programming | 1 / 9 `█░░░░░░░░░` |
-| 2-D Dynamic Programming | 0 / 2 `░░░░░░░░░░` |
+| 2-D Dynamic Programming | 1 / 2 `█████░░░░░` |
 | Greedy | 1 / 2 `█████░░░░░` |
 | Intervals | 0 / 4 `░░░░░░░░░░` |
 | Math & Geometry | 0 / 3 `░░░░░░░░░░` |
