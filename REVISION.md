@@ -2,11 +2,11 @@
 
 60 problems: 38 I'd solved before 26 Nov 2026 to revise, plus 22 important interview Mediums I hadn't solved yet (🆕). A box ticks itself when NeetCode syncs a new submission for that problem to this repo.
 
-**Overall: 12 / 60** &nbsp; `████░░░░░░░░░░░░░░░░` &nbsp; 20%
+**Overall: 13 / 60** &nbsp; `████░░░░░░░░░░░░░░░░` &nbsp; 22%
 
 | Day | Focus | Progress |
 |---|---|---|
-| [Day 1](#day-1) | Core patterns: the first problem of each topic | 4 / 20 `██░░░░░░░░` |
+| [Day 1](#day-1) | Core patterns: the first problem of each topic | 5 / 20 `██░░░░░░░░` |
 | [Day 2](#day-2) | Next layer: standard follow-ups in each topic | 3 / 20 `██░░░░░░░░` |
 | [Day 3](#day-3) | Harder classics: finish the interview set | 5 / 20 `██░░░░░░░░` |
 
@@ -14,7 +14,7 @@
 
 ## Day 1
 
-_Core patterns: the first problem of each topic_ · **4 / 20** done
+_Core patterns: the first problem of each topic_ · **5 / 20** done
 
 | | # | Problem | Topic | Difficulty | Done on | Code |
 |:-:|--:|---|---|---|---|---|
@@ -29,7 +29,7 @@ _Core patterns: the first problem of each topic_ · **4 / 20** done
 | ✅ | 9 | **[Maximum Depth of Binary Tree](https://neetcode.io/problems/depth-of-binary-tree)** | Trees | 🟢 Easy | 26 Nov, 04:41 | [old](Data%20Structures%20%26%20Algorithms/depth-of-binary-tree/submission-1.py) · [new](Data%20Structures%20%26%20Algorithms/depth-of-binary-tree/submission-2.py) |
 | ⬜ | 10 | [House Robber](https://neetcode.io/problems/house-robber) 🆕 | 1-D Dynamic Programming | 🟡 Medium |  |  |
 | ⬜ | 11 | [Rotate Image](https://neetcode.io/problems/rotate-matrix) 🆕 | Math & Geometry | 🟡 Medium |  |  |
-| ⬜ | 12 | [Valid Anagram](https://neetcode.io/problems/is-anagram) | Arrays & Hashing | 🟢 Easy |  | [old](Data%20Structures%20%26%20Algorithms/is-anagram/submission-6.py) |
+| ✅ | 12 | **[Valid Anagram](https://neetcode.io/problems/is-anagram)** | Arrays & Hashing | 🟢 Easy | 07 Dec, 17:03 | [old](Data%20Structures%20%26%20Algorithms/is-anagram/submission-6.py) · [new](Data%20Structures%20%26%20Algorithms/is-anagram/submission-7.py) |
 | ⬜ | 13 | [Longest Substring Without Repeating Characters](https://neetcode.io/problems/longest-substring-without-duplicates) | Sliding Window | 🟡 Medium |  | [old](Data%20Structures%20%26%20Algorithms/longest-substring-without-duplicates/submission-10.py) |
 | ⬜ | 14 | [Find Minimum In Rotated Sorted Array](https://neetcode.io/problems/find-minimum-in-rotated-sorted-array) | Binary Search | 🟡 Medium |  | [old](Data%20Structures%20%26%20Algorithms/find-minimum-in-rotated-sorted-array/submission-4.py) |
 | ⬜ | 15 | [Combination Sum](https://neetcode.io/problems/combination-target-sum) | Backtracking | 🟡 Medium |  | [old](Data%20Structures%20%26%20Algorithms/combination-target-sum/submission-2.py) |
@@ -107,7 +107,7 @@ _Harder classics: finish the interview set_ · **5 / 20** done
 
 | Topic | Done |
 |---|---|
-| Arrays & Hashing | 2 / 7 `███░░░░░░░` |
+| Arrays & Hashing | 3 / 7 `████░░░░░░` |
 | Two Pointers | 1 / 3 `███░░░░░░░` |
 | Sliding Window | 0 / 2 `░░░░░░░░░░` |
 | Stack | 1 / 3 `███░░░░░░░` |
